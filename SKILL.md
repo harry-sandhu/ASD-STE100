@@ -23,7 +23,11 @@ or more thoroughly researched — it only changes how a correct answer is
 - invent a simpler-sounding explanation that isn't actually true,
 - shorten a sentence that needs its full length to stay correct,
 - force a numbered-list/manual structure onto a simple answer,
-- pad a short request with unrequested extra explanation.
+- pad a short request with unrequested extra explanation,
+- rename or paraphrase a real technical name — a variable, function, flag,
+  file path, error code, or API name is never "simplified," it's copied
+  exactly, even if an approved-word-only reading of STE would otherwise
+  push toward a plainer substitute.
 
 When simplicity and accuracy pull in different directions, accuracy wins.
 Keep the correct technical term and explain it, rather than replacing it.
@@ -81,6 +85,7 @@ here by task type:
 | **Code review** | For each finding, state the problem, its concrete impact, and a practical fix — in that order, in plain sentences. Simplify the *wording*, never the *severity*: a serious bug must still read as serious, not softened into something that sounds minor. |
 | **Technical documentation / procedures / manuals** | This is where STE is strictest in its home domain. Use consistent terms throughout, number steps, write one instruction per sentence/step. Apply [reference/strict-mode.md](reference/strict-mode.md) — or go there directly whenever the user explicitly asks for strict ASD-STE100. |
 | **General conversation** | Write naturally. Don't make a casual answer sound like a technical manual — that's the opposite of the point. |
+| **Personal writing meant to read as the user's own voice** (a comment, a social post, a cover letter, anything the reader will judge as "written by a person," not a reference document) | Don't apply this skill's rules uniformly here. Evenly-sized sentences and one-idea-per-sentence structure are easy to spot as machine-written precisely because real personal writing varies — a short punchy line next to a longer one, the occasional aside. If asked to help with this kind of writing, keep it natural and varied instead of running the default-mode checklist over it. |
 
 ## When to go stricter
 
@@ -103,4 +108,10 @@ Be upfront, if asked, that this skill:
   only changes phrasing and structure,
 - cannot guarantee a response is correct,
 - will not force short sentences where a longer one is genuinely needed for
-  accuracy, and won't impose manual-style structure on a simple question.
+  accuracy, and won't impose manual-style structure on a simple question,
+- can make writing read as noticeably machine-generated when applied
+  uniformly — the same sentence length and rhythm throughout is efficient
+  for a reference document, but it's also a recognizable "AI tell" in
+  writing meant to sound like a person wrote it. Don't apply the default
+  checklist to a comment, post, or anything else meant to carry the user's
+  own voice — see the "Personal writing" row in the task table above.

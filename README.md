@@ -130,6 +130,20 @@ guarantee a response is correct. See the "Limitations" section of
 [`SKILL.md`](SKILL.md) for the full list of things it deliberately does
 not do.
 
+Two limitations worth calling out specifically, since they came up from
+real use after launch:
+
+- **It won't rename technical names.** A variable, function, flag, file
+  path, error code, or API name is copied exactly, never swapped for a
+  "simpler" word — the approved-word-only spirit of STE applies to general
+  vocabulary, not to the names of real things in your code or system.
+- **Don't use it on writing meant to sound like you.** Applying the same
+  sentence-length and one-idea-per-sentence rules uniformly is exactly
+  what makes text read as machine-generated — real personal writing (a
+  comment, a social post, a cover letter) varies in rhythm in a way a
+  reference document doesn't. Use this skill for explanations and
+  documentation, not for anything you want to sound like your own voice.
+
 It's also worth knowing where the rule content in this repo actually comes
 from: asd-ste100.org blocks automated fetches, and the official
 specification is free but distributed only on direct request to ASD/
