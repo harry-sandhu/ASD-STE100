@@ -30,6 +30,13 @@ as hard constraints rather than guidelines. Apply all of these:
   folding them into a sentence with commas.
 - **State the condition or command first in a warning/caution**, then the
   consequence — don't bury the instruction after the explanation.
+- **For any conditional step, put the condition before the instruction,
+  not after.** Write "If the build fails, delete the cache," not "Delete
+  the cache if the build fails." The second form is a real problem, not
+  just a style preference: a reader following steps one at a time can act
+  on "delete the cache" before reaching the "if" and finding out the
+  action wasn't supposed to happen yet. This applies everywhere a step
+  has a condition, not only in warnings and cautions.
 
 ## Words
 
