@@ -20,6 +20,10 @@ depth or accuracy.
 - [`reference/strict-mode.md`](reference/strict-mode.md) — the stricter,
   hard-constraint version of the rules, used for procedures/manuals or
   on explicit request for full ASD-STE100.
+- [`reference/examples.md`](reference/examples.md) — five real before/after
+  rewrites, one per task type, from actually running the skill's own test
+  prompts (a beginner API explanation, a debugging explanation, a research
+  summary, a procedure, and a code-review finding).
 
 ## Why use this
 
@@ -125,3 +129,23 @@ reasoning, factual accuracy, or research quality, and it does not
 guarantee a response is correct. See the "Limitations" section of
 [`SKILL.md`](SKILL.md) for the full list of things it deliberately does
 not do.
+
+It's also worth knowing where the rule content in this repo actually comes
+from: asd-ste100.org blocks automated fetches, and the official
+specification is free but distributed only on direct request to ASD/
+ASD-STAN, not as a scrapeable page. [`reference/rules.md`](reference/rules.md)
+is transparent about this — each rule is tagged with whether it comes from
+a Wikipedia paraphrase or from a named, attributed secondary source
+(Mike Unwalla's 2004 *Communicator* article, written with ASD's
+permission), not from the standard's own text. If you need certified
+ASD-STE100 compliance for a real aerospace/defense document, request the
+official specification directly rather than relying on this repo alone.
+
+## Contributing
+
+Issues and PRs are welcome — corrections to the rule attribution in
+[`reference/rules.md`](reference/rules.md) are especially useful if you
+have access to the official specification text and can point out where
+this repo's paraphrase drifts from it. This repo is MIT-licensed (see
+[`LICENSE`](LICENSE)); that license covers this repo's own writing, not
+the ASD-STE100 standard itself, which stays ASD's copyright and trademark.

@@ -1,6 +1,6 @@
 ---
 name: asd-ste100
-description: Apply ASD-STE100 (Simplified Technical English) writing principles — plain familiar words, short direct sentences, active voice, one idea at a time, consistent terminology — to make AI-written explanations, technical documentation, research summaries, coding/debugging explanations, and code-review feedback clearer, without cutting technical depth or accuracy. Use this whenever the user asks to explain a technical concept, simplify a complex explanation, write or improve a procedure/manual/how-to, produce clear step-by-step instructions, review code and explain the findings, summarize or write up research or analysis, or explicitly mentions ASD-STE100, Simplified Technical English, plain language, or controlled language. Do not use it to reshape ordinary conversation, short factual answers, or routine coding work where no explanation is being written — it governs how explanatory prose reads, not whether code gets written or how much gets said.
+description: Apply ASD-STE100 (Simplified Technical English) writing principles — plain familiar words, short direct sentences, active voice, one idea at a time, consistent terminology — to make AI-written explanations, technical documentation, research summaries, coding/debugging explanations, and code-review feedback clearer, without cutting technical depth or accuracy. Use this whenever the user asks to explain a technical concept, simplify a complex explanation, write or improve a procedure/manual/how-to, produce clear step-by-step instructions, review code and explain the findings (a PR review or audit, not a silent bug fix), summarize or write up research or analysis, or explicitly mentions ASD-STE100, Simplified Technical English, plain language, or controlled language. Do not use it to reshape ordinary conversation, short factual answers, or routine coding work where no explanation is being written (e.g. "fix this bug," "add this column") — it governs how explanatory prose reads, not whether code gets written or how much gets said.
 ---
 
 # ASD-STE100 for AI writing
@@ -34,7 +34,9 @@ Apply these by default to explanatory writing, at a level suited for normal
 communication — not the full controlled-language strictness described in
 [reference/strict-mode.md](reference/strict-mode.md). Full attribution of
 which rule below comes from the standard itself versus is an AI-specific
-adaptation is in [reference/rules.md](reference/rules.md).
+adaptation is in [reference/rules.md](reference/rules.md). For a worked
+before/after rewrite in each task category below, see
+[reference/examples.md](reference/examples.md).
 
 - **Plain, familiar words.** Prefer the common word over the impressive one
   ("use," not "utilize"; "start," not "initiate"). Keep a precise technical

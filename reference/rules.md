@@ -5,14 +5,21 @@ skill adds on top. Use it when precision about "is this really STE"
 matters — for example, when a user who knows the standard asks why a
 particular rule is applied.
 
-The official ASD-STE100 specification text is distributed free by
-ASD-STE100 / ASD-STAN at asd-ste100.org, but is not reproducible here
-verbatim and its own pages could not be fetched during research for this
-skill (HTTP 403). Everything below attributed to "the standard" is a
-paraphrase sourced from the standard's own published structure as
-summarized on Wikipedia ("Simplified Technical English"), not a quote of
-the official text. If exact wording matters, get the free copy from
-asd-ste100.org directly.
+The official ASD-STE100 specification text is copyrighted by ASD and
+distributed free only on request through asd-ste100.org or ASD-STAN — it
+is not a page that can be scraped (asd-ste100.org returns HTTP 403 to
+automated fetches), and it isn't reproduced here. Rules below marked
+**(Wikipedia)** are a paraphrase sourced from the standard's own published
+structure as summarized on Wikipedia's "Simplified Technical English"
+article, not a quote of the official text. Rules marked **(Unwalla 2004)**
+are confirmed, with a worked example, by Mike Unwalla FISTC's article
+*"AECMA Simplified English"* in *Communicator* (the UK Society for
+Technical Communication's journal), Winter 2004 — a named-author piece
+that includes a dictionary figure explicitly "reproduced with the kind
+permission of ASD," so it's a stronger secondary source than an
+unattributed web summary, though still not the standard's own words. If
+exact wording matters, request the free official copy from asd-ste100.org
+directly.
 
 As of Issue 9 (January 2025), ASD-STE100 contains 53 writing rules plus a
 dictionary of roughly 900 approved words, split across word rules and
@@ -22,45 +29,69 @@ something works).
 
 ## Rules that come from the standard itself
 
-- **Sentence length targets:** no more than 20 words in an instruction
-  (a procedure step), no more than 25 words in descriptive text. In this
-  skill's default (80%) mode this is a *guideline for noticing bloated
-  sentences*, not a hard cap — see [strict-mode.md](strict-mode.md) for
-  when to enforce it literally.
-- **One topic per paragraph; roughly six sentences per paragraph** before
-  it should be split or turned into a list.
-- **Write one instruction per sentence.** Don't chain "do X and check Y"
-  into a single sentence — give the reader two sentences, or two steps.
-- **Use vertical (numbered/bulleted) lists for complex material** rather
-  than folding several parallel items into running prose.
+- **Sentence length targets (Unwalla 2004, confirms Wikipedia):** "the
+  recommended maximum is 20 words in a procedural sentence and 25 words in
+  a descriptive sentence" — quoted directly from the Communicator article.
+  In this skill's default (80%) mode this is a *guideline for noticing
+  bloated sentences*, not a hard cap — see
+  [strict-mode.md](strict-mode.md) for when to enforce it literally.
+- **One topic per paragraph; roughly six sentences per paragraph**
+  (Wikipedia) before it should be split or turned into a list.
+- **Write one instruction per sentence.** (Wikipedia) Don't chain "do X
+  and check Y" into a single sentence — give the reader two sentences, or
+  two steps.
+- **Use vertical (numbered/bulleted) lists for complex material**
+  (Wikipedia) rather than folding several parallel items into running
+  prose. Unwalla separately confirms AECMA SE/STE's convention of
+  introducing a dash-led list item.
 - **Use approved words only, each with one part of speech and one
-  meaning.** The standard's dictionary gives a word, the part of speech it
-  is approved as, and the one meaning it is approved for; other meanings
-  of that same word are not allowed. Example from the standard: the verb
-  "close" is approved (move together / stop something from going in or
-  out; operate a circuit breaker), but the adjective "close" ("near") is
-  not — "do not go close to the landing gear" is not STE, "do not go near
-  the landing gear" is.
+  meaning (Unwalla 2004, confirms Wikipedia).** The article states this
+  directly: "For each word that you are allowed to use, AECMA SE
+  specifies the meaning of that word. Generally, one word has just one
+  meaning." Its worked example: *oil* is approved as a noun ("the oil is
+  contaminated") but not as a verb ("oil the bearings"), even though
+  everyday English uses both. A second example from the standard's own
+  dictionary (Wikipedia): the verb "close" is approved (move together;
+  operate a circuit breaker), but the adjective "close" ("near") is not —
+  "do not go close to the landing gear" is not STE, "do not go near the
+  landing gear" is.
 - **Technical nouns and verbs outside the general dictionary are still
-  allowed** when they are the genuine technical term for the thing (the
-  standard's own examples: "grease," "propeller," "aural warning system,"
-  "to ream," "to drill"). STE restricts general vocabulary, not real
-  technical terminology.
-- **Approved verb forms:** infinitive, imperative, simple present, simple
+  allowed** (Wikipedia) when they are the genuine technical term for the
+  thing (the standard's own examples: "grease," "propeller," "aural
+  warning system," "to ream," "to drill"). STE restricts general
+  vocabulary, not real technical terminology.
+- **Approved verb forms (Wikipedia; Unwalla 2004 independently flags the
+  same restriction):** infinitive, imperative, simple present, simple
   past, simple future, and the past participle used only as an adjective
-  (e.g. "the changed file"). Auxiliary-heavy constructions (e.g. perfect
-  tenses) are avoided in favor of these simpler forms.
+  (e.g. "the changed file"). Unwalla's article specifically discusses STE
+  disallowing the present perfect tense — his example: STE would reject
+  "We have received reports that the engines are defective" in favor of
+  "We received reports that the engines are defective" — and notes this
+  is a rule he personally disagrees with, since the two forms carry a
+  slightly different meaning in ordinary English. That's useful nuance:
+  even an experienced practitioner finds this particular restriction
+  debatable, which is part of why this skill treats it as a strict-mode
+  rule rather than a default-mode one.
 - **"-ing" forms are approved only as a technical noun, or as a modifier
-  inside a technical noun** (e.g. "the operating temperature") — not as a
-  general substitute for a simple-tense verb.
-- **Use the active voice.** In descriptive writing, use the passive voice
-  only when the actor genuinely is not known.
-- **Don't build multi-word noun strings longer than three words.** A noun
-  cluster like "the task queue priority handler" should be rephrased
-  ("the handler that sets task-queue priority").
+  inside a technical noun** (Wikipedia; e.g. "the operating temperature")
+  — not as a general substitute for a simple-tense verb.
+- **Use the active voice; avoid the passive voice** (Unwalla 2004 lists
+  this as one of AECMA SE's "best-practice guidelines that most technical
+  communicators should be following anyway"; Wikipedia adds the
+  exception). In descriptive writing, use the passive voice only when the
+  actor genuinely is not known.
+- **Don't build multi-word noun strings longer than three words
+  (Unwalla 2004, confirms Wikipedia, with a worked example).** The
+  article's own example: instead of "Runway light connection resistance
+  calibration," write "Calibration of the resistance on a runway light
+  connection."
 - **Don't drop words (subject, verb, article) just to shorten a
-  sentence.** "Files not backed up" omits grammar that "the files that
-  are not backed up" keeps; STE prefers the complete form.
+  sentence.** (Wikipedia) "Files not backed up" omits grammar that "the
+  files that are not backed up" keeps; STE prefers the complete form.
+- **"Be as specific as possible."** (Unwalla 2004, listed alongside short
+  sentences and active voice as one of AECMA SE's general best-practice
+  rules.) This directly backs this skill's "explain instructions as
+  precisely as possible" guidance in SKILL.md.
 
 ## Adaptations made specifically for AI communication (not in the standard)
 
