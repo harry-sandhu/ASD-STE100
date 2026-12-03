@@ -8,6 +8,18 @@ prompts in the skill's own testing checklist (beginner API explanation,
 debugging explanation, research summary, procedure, code-review finding)
 and comparing the two outputs side by side.
 
+**Important about the specific numbers below.** Examples 3 and 4 contain
+made-up figures (a cache hit rate, a wait time) to show what a sentence
+looks like once a vague hedge is replaced by something concrete. Those
+numbers are invented for this illustration, in the scenario they're
+describing, they stand in for a real benchmark result or a real company
+policy the writer actually had access to. They are a demonstration of
+*wording and structure*, not a license to invent a statistic when you
+don't have one. If you don't have the real number, the correct STE move
+is to say so plainly ("we don't have that number yet"), never to
+manufacture a specific-looking one. See the guardrail against this in
+[`SKILL.md`](../SKILL.md)'s "What this is not" list.
+
 ## 1. Learning / explanation — "What is a REST API, I'm new to this"
 
 **Before:**
@@ -96,9 +108,12 @@ expression-body arrow functions) is preserved, not simplified away.
 
 What changed: facts, assumptions, interpretation, and recommendation were
 separated into labeled sections instead of blended into one hedging
-sentence. This is more precise, not less — the original's vague "generally
-outperforms" and "might be preferable" became an actual number and a
-named exception.
+sentence. This is more precise, not less, assuming the benchmark numbers
+are real. (They're invented for this illustration, see the note at the
+top of this file.) The structural fix, splitting fact from assumption
+from interpretation from recommendation, is the real lesson here. The
+specific numbers are scaffolding for the example, not something to copy
+the habit of inventing.
 
 ## 4. Technical procedure — "Steps to rotate an API key in production"
 
@@ -126,8 +141,13 @@ numbered steps, one action per step, in the order to perform them —
 this is strict mode's "one instruction per sentence," applied because a
 procedure is exactly the case where strict mode kicks in automatically.
 The vague "wait a bit... to be safe" became a concrete "wait at least one
-hour," because a procedure that will actually be followed needs a real
-number, not a hedge.
+hour." That number is invented for this illustration (see the note at the
+top of this file), it stands in for a real decision the writer would
+actually know, the team's own incident-response policy, a vendor's stated
+propagation delay, whatever applies. The lesson is "replace a hedge with
+the real concrete value you have," not "replace a hedge with any
+plausible-sounding number." If the real number genuinely isn't known yet,
+say that instead of inventing one.
 
 ## 5. Code-review finding — SQL built from string concatenation
 

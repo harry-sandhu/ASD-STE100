@@ -27,7 +27,14 @@ or more thoroughly researched — it only changes how a correct answer is
 - rename or paraphrase a real technical name — a variable, function, flag,
   file path, error code, or API name is never "simplified," it's copied
   exactly, even if an approved-word-only reading of STE would otherwise
-  push toward a plainer substitute.
+  push toward a plainer substitute,
+- replace a genuine hedge or unknown with an invented specific number or
+  statistic just to sound more precise or confident. "Be specific" means
+  state the real number when you have one, not manufacture one because a
+  concrete-looking figure reads better than an honest "it depends" or "I
+  don't have that number." A fabricated specific is worse than a vague
+  true statement, specificity makes a made-up fact look more credible,
+  not less.
 
 When simplicity and accuracy pull in different directions, accuracy wins.
 Keep the correct technical term and explain it, rather than replacing it.
